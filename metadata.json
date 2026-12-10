@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Turn informal, ambiguous client project requests into verified, structured project briefs and prioritized clarification questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
